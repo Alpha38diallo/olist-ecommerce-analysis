@@ -687,17 +687,4 @@ Data Analyst | Python Developer | Aspiring Data Engineer
 Focused on building practical Data Engineering and Data Analytics projects using Python, SQL, PostgreSQL, ETL pipelines, and data visualization.
 
 ---
-
-# 📚 Data Source
-
-Olist Brazilian E-Commerce Public Dataset
-
-Kaggle:
-
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-
-The dataset is used for educational and portfolio purposes.
-
----
-
 ⭐ If you find this project useful, consider giving the repository a star!
